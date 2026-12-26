@@ -1,0 +1,35 @@
+Candidate ID: CAND-063
+Name: Oliver Perry
+Email: oliver.perry63@example.com
+Title: UI Engineer
+Location: Denver, CO
+Total Experience: 7.6 years
+Primary Track: frontend
+Education: B.S. in Information Systems, UT Austin
+
+SUMMARY
+UI Engineer with 7.6 years of experience specializing in CSS, TypeScript, React, Redux. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, TypeScript, React, Redux, Web Performance, Storybook, Tailwind CSS
+
+EXPERIENCE
+- UI Engineer at Crestline Tech (2023 - Present)
+  * Architected and delivered production features using CSS, Storybook, TypeScript.
+  * Improved core workflow latency and reliability by 18% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- UI Engineer at Loomis Software (2021 - 2023)
+  * Architected and delivered production features using Storybook, Redux, Tailwind CSS.
+  * Improved core workflow latency and reliability by 30% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- UI Engineer at Harbor Logistics (2018 - 2021)
+  * Architected and delivered production features using React, Storybook, CSS.
+  * Improved core workflow latency and reliability by 23% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, TypeScript, React.
+- Automated monitoring and deployment workflows incorporating Storybook, Tailwind CSS.
+
+CERTIFICATIONS
+- Meta Front-End Developer Certificate

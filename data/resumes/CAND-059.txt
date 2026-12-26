@@ -1,0 +1,35 @@
+Candidate ID: CAND-059
+Name: Julian Menon
+Email: julian.menon59@example.com
+Title: Senior Frontend Developer
+Location: Remote (US)
+Total Experience: 6.3 years
+Primary Track: frontend
+Education: B.S. in Computer Science, UIUC
+
+SUMMARY
+Senior Frontend Developer with 6.3 years of experience specializing in CSS, HTML, JavaScript, Storybook. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, HTML, JavaScript, Storybook, AWS, Accessibility, Web Performance, Docker, Redux, GraphQL
+
+EXPERIENCE
+- Senior Frontend Developer at CoreStack (2023 - Present)
+  * Architected and delivered production features using Storybook, Redux, Web Performance.
+  * Improved core workflow latency and reliability by 50% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Frontend Developer at Veridian Labs (2022 - 2023)
+  * Architected and delivered production features using JavaScript, Accessibility, Docker.
+  * Improved core workflow latency and reliability by 51% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Frontend Developer at CoreStack (2020 - 2022)
+  * Architected and delivered production features using GraphQL, Redux, JavaScript.
+  * Improved core workflow latency and reliability by 38% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, HTML, JavaScript.
+- Automated monitoring and deployment workflows incorporating Redux, GraphQL.
+
+CERTIFICATIONS
+- Google Cloud Professional Developer

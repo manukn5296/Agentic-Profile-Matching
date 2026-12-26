@@ -1,0 +1,27 @@
+Candidate ID: CAND-090
+Name: Leo Das
+Email: leo.das90@example.com
+Title: API Engineer
+Location: Seattle, WA
+Total Experience: 1.8 years
+Primary Track: backend
+Education: B.Tech in Software Engineering, Georgia Tech
+
+SUMMARY
+API Engineer with 1.8 years of experience specializing in Python, REST APIs, SQL, Redis. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Python, REST APIs, SQL, Redis, Kafka, GraphQL, FastAPI, Django
+
+EXPERIENCE
+- API Engineer at FinEdge (2024 - Present)
+  * Architected and delivered production features using Python, FastAPI, GraphQL.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable backend application using Python, REST APIs, SQL.
+- Automated monitoring and deployment workflows incorporating FastAPI, Django.
+
+CERTIFICATIONS
+- Certified Kubernetes Application Developer

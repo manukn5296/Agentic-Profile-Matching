@@ -1,0 +1,30 @@
+Candidate ID: CAND-001
+Name: John Mercer
+Email: john.mercer@example.com
+Title: Senior Frontend Engineer
+Location: San Francisco, CA
+Total Experience: 6.0 years
+Primary Track: frontend
+Education: B.S. in Computer Science, UC Berkeley
+
+SUMMARY
+Senior Frontend Engineer with 6.0 years of experience building enterprise React and TypeScript analytics platforms. Led migration to Next.js and cut Core Web Vitals LCP by 42% while enforcing Jest/Cypress test coverage.
+
+SKILLS
+React, TypeScript, JavaScript, HTML, CSS, Redux, Next.js, REST APIs, Jest, Cypress, Tailwind CSS, Web Performance, Accessibility, CI/CD, Git
+
+EXPERIENCE
+- Senior Frontend Engineer at Atlas Analytics (2023 - Present)
+  * Led frontend architecture for real-time analytics dashboards using React, TypeScript, Redux, and Next.js.
+  * Improved page load performance by 42% and achieved WCAG AA accessibility compliance.
+  * Established automated testing pipeline with Jest and Cypress, reaching 91% critical-path coverage.
+- Frontend Engineer at Nimbus Cloud (2020 - 2023)
+  * Built reusable component library with React, Tailwind CSS, and REST APIs serving 120k daily users.
+  * Set up CI/CD preview deployments and mentored 3 junior frontend engineers.
+
+PROJECTS
+- Open-source React + TypeScript virtualized data grid with accessibility keyboard navigation.
+- Next.js executive metrics portal integrated with REST APIs and automated Cypress regression suites.
+
+CERTIFICATIONS
+- Meta Front-End Developer Certificate

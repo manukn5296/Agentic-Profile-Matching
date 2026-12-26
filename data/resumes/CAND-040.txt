@@ -1,0 +1,24 @@
+Candidate ID: CAND-040
+Name: Nisha Reed
+Email: nisha.reed40@example.com
+Title: React Developer
+Location: Chicago, IL
+Total Experience: 4.2 years
+Primary Track: frontend
+Education: B.Tech in Software Engineering, NYU
+
+SUMMARY
+React Developer with 4.2 years of experience specializing in JavaScript, React, HTML, CSS. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+JavaScript, React, HTML, CSS, Cypress, REST APIs, Accessibility, Next.js, Web Performance, Redux
+
+EXPERIENCE
+- React Developer at Clearview Data (2022 - Present)
+  * Architected and delivered production features using Accessibility, Cypress, CSS.
+  * Improved core workflow latency and reliability by 50% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable frontend application using JavaScript, React, HTML.
+- Automated monitoring and deployment workflows incorporating Web Performance, Redux.

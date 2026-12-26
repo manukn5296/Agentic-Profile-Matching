@@ -1,0 +1,24 @@
+Candidate ID: CAND-058
+Name: Ishita Morgan
+Email: ishita.morgan58@example.com
+Title: API Engineer
+Location: Seattle, WA
+Total Experience: 3.0 years
+Primary Track: backend
+Education: B.S. in Electrical Engineering, University of Washington
+
+SUMMARY
+API Engineer with 3.0 years of experience specializing in Python, PostgreSQL, SQL, REST APIs. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Python, PostgreSQL, SQL, REST APIs, Microservices, AWS, Go, Java
+
+EXPERIENCE
+- API Engineer at Kinetic Studio (2023 - Present)
+  * Architected and delivered production features using Go, SQL, Python.
+  * Improved core workflow latency and reliability by 43% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable backend application using Python, PostgreSQL, SQL.
+- Automated monitoring and deployment workflows incorporating Go, Java.

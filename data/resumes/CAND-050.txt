@@ -1,0 +1,27 @@
+Candidate ID: CAND-050
+Name: Nora Patel
+Email: nora.patel50@example.com
+Title: Web Application Engineer
+Location: Chicago, IL
+Total Experience: 1.4 years
+Primary Track: fullstack
+Education: M.S. in Data Science, Carnegie Mellon University
+
+SUMMARY
+Web Application Engineer with 1.4 years of experience specializing in JavaScript, React, Python, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+JavaScript, React, Python, SQL, MongoDB, Django, CI/CD, Redis, Next.js, Node.js
+
+EXPERIENCE
+- Web Application Engineer at Harbor Logistics (2025 - Present)
+  * Architected and delivered production features using Python, Redis, Next.js.
+  * Improved core workflow latency and reliability by 29% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using JavaScript, React, Python.
+- Automated monitoring and deployment workflows incorporating Next.js, Node.js.
+
+CERTIFICATIONS
+- Google Cloud Professional Developer

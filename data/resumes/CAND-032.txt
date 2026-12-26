@@ -1,0 +1,35 @@
+Candidate ID: CAND-032
+Name: Ethan Collins
+Email: ethan.collins32@example.com
+Title: Web Application Engineer
+Location: Remote (US)
+Total Experience: 6.5 years
+Primary Track: fullstack
+Education: M.S. in Data Science, Carnegie Mellon University
+
+SUMMARY
+Web Application Engineer with 6.5 years of experience specializing in React, SQL, Python, REST APIs. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, SQL, Python, REST APIs, JavaScript, Terraform, AWS, CI/CD, Docker, PostgreSQL, Django
+
+EXPERIENCE
+- Web Application Engineer at CoreStack (2023 - Present)
+  * Architected and delivered production features using Django, SQL, React.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Web Application Engineer at Kinetic Studio (2022 - 2023)
+  * Architected and delivered production features using Python, SQL, JavaScript.
+  * Improved core workflow latency and reliability by 38% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Web Application Engineer at BrightPath Health (2020 - 2022)
+  * Architected and delivered production features using REST APIs, Python, Docker.
+  * Improved core workflow latency and reliability by 41% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using React, SQL, Python.
+- Automated monitoring and deployment workflows incorporating PostgreSQL, Django.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

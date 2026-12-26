@@ -1,0 +1,28 @@
+Candidate ID: CAND-028
+Name: Hannah Desai
+Email: hannah.desai28@example.com
+Title: Staff Frontend Engineer
+Location: Austin, TX
+Total Experience: 4.6 years
+Primary Track: frontend
+Education: M.S. in Computer Science, NYU
+
+SUMMARY
+Staff Frontend Engineer with 4.6 years of experience specializing in TypeScript, React, CSS, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+TypeScript, React, CSS, JavaScript, HTML, Storybook, AWS, Next.js, Jest, Node.js, REST APIs, Accessibility, Vite
+
+EXPERIENCE
+- Staff Frontend Engineer at Harbor Logistics (2023 - Present)
+  * Architected and delivered production features using Jest, Vite, AWS.
+  * Improved core workflow latency and reliability by 47% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Frontend Engineer at Solstice Commerce (2021 - 2023)
+  * Architected and delivered production features using Accessibility, JavaScript, Node.js.
+  * Improved core workflow latency and reliability by 42% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using TypeScript, React, CSS.
+- Automated monitoring and deployment workflows incorporating Accessibility, Vite.

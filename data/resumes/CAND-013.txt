@@ -1,0 +1,35 @@
+Candidate ID: CAND-013
+Name: Rohan Reddy
+Email: rohan.reddy13@example.com
+Title: Web Application Engineer
+Location: San Francisco, CA
+Total Experience: 9.2 years
+Primary Track: fullstack
+Education: B.S. in Information Systems, UT Austin
+
+SUMMARY
+Web Application Engineer with 9.2 years of experience specializing in SQL, JavaScript, Python, Git. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, JavaScript, Python, Git, Next.js, Django, Terraform, TypeScript
+
+EXPERIENCE
+- Web Application Engineer at Gridline AI (2025 - Present)
+  * Architected and delivered production features using Django, TypeScript, Next.js.
+  * Improved core workflow latency and reliability by 43% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Web Application Engineer at Nimbus Cloud (2022 - 2025)
+  * Architected and delivered production features using JavaScript, Python, TypeScript.
+  * Improved core workflow latency and reliability by 34% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Web Application Engineer at Atlas Analytics (2017 - 2022)
+  * Architected and delivered production features using Terraform, Python, Django.
+  * Improved core workflow latency and reliability by 38% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using SQL, JavaScript, Python.
+- Automated monitoring and deployment workflows incorporating Terraform, TypeScript.
+
+CERTIFICATIONS
+- Google Cloud Professional Developer

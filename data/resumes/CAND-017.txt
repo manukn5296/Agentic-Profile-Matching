@@ -1,0 +1,24 @@
+Candidate ID: CAND-017
+Name: Grace Kapoor
+Email: grace.kapoor17@example.com
+Title: Software Engineer
+Location: Denver, CO
+Total Experience: 1.8 years
+Primary Track: fullstack
+Education: M.S. in Data Science, NYU
+
+SUMMARY
+Software Engineer with 1.8 years of experience specializing in SQL, Python, JavaScript, Django. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, Python, JavaScript, Django, Node.js, GraphQL, Next.js, MongoDB
+
+EXPERIENCE
+- Software Engineer at Solstice Commerce (2024 - Present)
+  * Architected and delivered production features using Next.js, Django, Node.js.
+  * Improved core workflow latency and reliability by 19% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using SQL, Python, JavaScript.
+- Automated monitoring and deployment workflows incorporating Next.js, MongoDB.

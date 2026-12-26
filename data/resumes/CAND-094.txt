@@ -1,0 +1,27 @@
+Candidate ID: CAND-094
+Name: Claire Malhotra
+Email: claire.malhotra94@example.com
+Title: UI Engineer
+Location: Denver, CO
+Total Experience: 1.6 years
+Primary Track: frontend
+Education: M.S. in Data Science, Georgia Tech
+
+SUMMARY
+UI Engineer with 1.6 years of experience specializing in React, HTML, TypeScript, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, HTML, TypeScript, JavaScript, CSS, CI/CD, AWS, Accessibility, GraphQL, Cypress, REST APIs, Jest, Redux
+
+EXPERIENCE
+- UI Engineer at Nimbus Cloud (2024 - Present)
+  * Architected and delivered production features using React, Redux, JavaScript.
+  * Improved core workflow latency and reliability by 20% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable frontend application using React, HTML, TypeScript.
+- Automated monitoring and deployment workflows incorporating Jest, Redux.
+
+CERTIFICATIONS
+- Certified Kubernetes Application Developer

@@ -1,0 +1,27 @@
+Candidate ID: CAND-099
+Name: Audrey Reddy
+Email: audrey.reddy99@example.com
+Title: Senior Frontend Developer
+Location: New York, NY
+Total Experience: 1.1 years
+Primary Track: frontend
+Education: B.S. in Computer Science, Georgia Tech
+
+SUMMARY
+Senior Frontend Developer with 1.1 years of experience specializing in TypeScript, HTML, CSS, GraphQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+TypeScript, HTML, CSS, GraphQL, Accessibility, Docker, Jest, Redux
+
+EXPERIENCE
+- Senior Frontend Developer at Clearview Data (2025 - Present)
+  * Architected and delivered production features using CSS, TypeScript, Redux.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable frontend application using TypeScript, HTML, CSS.
+- Automated monitoring and deployment workflows incorporating Jest, Redux.
+
+CERTIFICATIONS
+- DeepLearning.AI Generative AI Specialist

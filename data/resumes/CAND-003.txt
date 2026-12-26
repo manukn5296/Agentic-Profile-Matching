@@ -1,0 +1,29 @@
+Candidate ID: CAND-003
+Name: Elena Vance
+Email: elena.vance@example.com
+Title: Staff Frontend Engineer
+Location: Remote (US)
+Total Experience: 7.5 years
+Primary Track: frontend
+Education: M.S. in Computer Science, Carnegie Mellon University
+
+SUMMARY
+Staff Frontend Engineer with 7.5 years of experience scaling React, TypeScript, Next.js, and GraphQL web platforms on AWS with strong automated testing and performance engineering discipline.
+
+SKILLS
+React, TypeScript, JavaScript, HTML, CSS, Redux, Next.js, GraphQL, Jest, Cypress, REST APIs, AWS, Docker, CI/CD, Web Performance, Accessibility, Storybook
+
+EXPERIENCE
+- Staff Frontend Engineer at Veridian Labs (2022 - Present)
+  * Owned multi-team frontend platform using React, TypeScript, Next.js, GraphQL, and Redux.
+  * Reduced bundle size by 38% and scaled CI/CD testing with Jest and Cypress.
+- Senior Frontend Engineer at FinEdge (2019 - 2022)
+  * Shipped accessible trading dashboards using REST APIs, Web Performance audits, and Storybook.
+  * Deployed containerized web apps with Docker and AWS.
+
+PROJECTS
+- Enterprise micro-frontend architecture with shared React/TypeScript design system.
+- Automated Lighthouse & Accessibility CI gate for pull requests.
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect

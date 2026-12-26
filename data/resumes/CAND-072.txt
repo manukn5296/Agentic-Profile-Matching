@@ -1,0 +1,32 @@
+Candidate ID: CAND-072
+Name: Hannah Menon
+Email: hannah.menon72@example.com
+Title: AI Engineer
+Location: Bengaluru, India
+Total Experience: 4.6 years
+Primary Track: ml
+Education: B.S. in Electrical Engineering, UC Berkeley
+
+SUMMARY
+AI Engineer with 4.6 years of experience specializing in Machine Learning, Statistics, PyTorch, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Machine Learning, Statistics, PyTorch, SQL, Python, MLOps, Scikit-learn, Vector Databases, Spark, Evaluation, LangGraph, RAG, Kubernetes, LLMs
+
+EXPERIENCE
+- AI Engineer at CoreStack (2024 - Present)
+  * Architected and delivered production features using Machine Learning, Python, Spark.
+  * Improved core workflow latency and reliability by 44% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- AI Engineer at Solstice Commerce (2023 - 2024)
+  * Architected and delivered production features using MLOps, SQL, Scikit-learn.
+  * Improved core workflow latency and reliability by 33% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- AI Engineer at Harbor Logistics (2021 - 2023)
+  * Architected and delivered production features using Python, Kubernetes, Vector Databases.
+  * Improved core workflow latency and reliability by 49% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable ml application using Machine Learning, Statistics, PyTorch.
+- Automated monitoring and deployment workflows incorporating Kubernetes, LLMs.

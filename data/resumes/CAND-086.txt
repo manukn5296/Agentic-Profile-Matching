@@ -1,0 +1,35 @@
+Candidate ID: CAND-086
+Name: Hannah Mehta
+Email: hannah.mehta86@example.com
+Title: Staff Frontend Engineer
+Location: Remote (US)
+Total Experience: 9.2 years
+Primary Track: frontend
+Education: B.Tech in Software Engineering, IIT Bombay
+
+SUMMARY
+Staff Frontend Engineer with 9.2 years of experience specializing in HTML, TypeScript, JavaScript, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, TypeScript, JavaScript, React, CSS, Webpack, REST APIs, Next.js, Accessibility, Cypress, Storybook, Jest, Web Performance, GraphQL
+
+EXPERIENCE
+- Staff Frontend Engineer at CoreStack (2025 - Present)
+  * Architected and delivered production features using Web Performance, GraphQL, REST APIs.
+  * Improved core workflow latency and reliability by 21% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Frontend Engineer at CoreStack (2023 - 2025)
+  * Architected and delivered production features using React, JavaScript, Jest.
+  * Improved core workflow latency and reliability by 38% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Frontend Engineer at Vanguard Digital (2017 - 2023)
+  * Architected and delivered production features using Next.js, JavaScript, Cypress.
+  * Improved core workflow latency and reliability by 35% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, TypeScript, JavaScript.
+- Automated monitoring and deployment workflows incorporating Web Performance, GraphQL.
+
+CERTIFICATIONS
+- Google Cloud Professional Developer

@@ -1,0 +1,28 @@
+Candidate ID: CAND-070
+Name: Elena Rivera
+Email: elena.rivera70@example.com
+Title: Staff Frontend Engineer
+Location: Seattle, WA
+Total Experience: 4.9 years
+Primary Track: frontend
+Education: B.S. in Information Systems, UIUC
+
+SUMMARY
+Staff Frontend Engineer with 4.9 years of experience specializing in CSS, TypeScript, JavaScript, HTML. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, TypeScript, JavaScript, HTML, CI/CD, Next.js, Cypress, Web Performance
+
+EXPERIENCE
+- Staff Frontend Engineer at Loomis Software (2023 - Present)
+  * Architected and delivered production features using Cypress, TypeScript, JavaScript.
+  * Improved core workflow latency and reliability by 42% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Frontend Engineer at Crestline Tech (2021 - 2023)
+  * Architected and delivered production features using HTML, Cypress, TypeScript.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, TypeScript, JavaScript.
+- Automated monitoring and deployment workflows incorporating Cypress, Web Performance.

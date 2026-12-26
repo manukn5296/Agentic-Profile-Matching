@@ -1,0 +1,802 @@
+[
+  {
+    "candidate_id": "CAND-001",
+    "name": "John Mercer",
+    "title": "Senior Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 6.0,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-002",
+    "name": "Jane Alvarez",
+    "title": "Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 4.0,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-003",
+    "name": "Elena Vance",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 7.5,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-004",
+    "name": "Nisha Sanders",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 7.2,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-005",
+    "name": "Ava Kapoor",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 5.1,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-006",
+    "name": "Gabriel Morris",
+    "title": "Senior Full Stack Developer",
+    "track": "fullstack",
+    "years_experience": 6.0,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-007",
+    "name": "Owen Cooper",
+    "title": "Senior Frontend Developer",
+    "track": "frontend",
+    "years_experience": 1.9,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-008",
+    "name": "Noah Ward",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 7.2,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-009",
+    "name": "Leah Hayes",
+    "title": "Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 1.8,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-010",
+    "name": "Vikram Mehta",
+    "title": "Platform Engineer",
+    "track": "backend",
+    "years_experience": 3.5,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-011",
+    "name": "Elena Reddy",
+    "title": "Senior Backend Developer",
+    "track": "backend",
+    "years_experience": 2.1,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-012",
+    "name": "Rohan Ward",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 6.3,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-013",
+    "name": "Rohan Reddy",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 9.2,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-014",
+    "name": "Isaac Morgan",
+    "title": "Full Stack Engineer",
+    "track": "fullstack",
+    "years_experience": 9.5,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-015",
+    "name": "Mateo Mehta",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 5.4,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-016",
+    "name": "Daniel Gupta",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 6.3,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-017",
+    "name": "Grace Kapoor",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 1.8,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-018",
+    "name": "Henry Morris",
+    "title": "Machine Learning Engineer",
+    "track": "ml",
+    "years_experience": 3.8,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-019",
+    "name": "Arjun Mehta",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 4.2,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-020",
+    "name": "Kavya Patel",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 4.8,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-021",
+    "name": "Maya Diaz",
+    "title": "React Developer",
+    "track": "frontend",
+    "years_experience": 8.1,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-022",
+    "name": "Gabriel Kulkarni",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 6.3,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-023",
+    "name": "Sophia Menon",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 7.1,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-024",
+    "name": "Ruby Iyer",
+    "title": "Machine Learning Engineer",
+    "track": "ml",
+    "years_experience": 10.0,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-025",
+    "name": "Isaac Sanders",
+    "title": "Platform Engineer",
+    "track": "backend",
+    "years_experience": 2.2,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-026",
+    "name": "Leah Ward",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 10.5,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-027",
+    "name": "Meera Ward",
+    "title": "Machine Learning Engineer",
+    "track": "ml",
+    "years_experience": 3.5,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-028",
+    "name": "Hannah Desai",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 4.6,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-029",
+    "name": "Leo Carter",
+    "title": "AI Engineer",
+    "track": "ml",
+    "years_experience": 7.7,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-030",
+    "name": "Dev Carter",
+    "title": "Full Stack Engineer",
+    "track": "fullstack",
+    "years_experience": 7.0,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-031",
+    "name": "Riya Collins",
+    "title": "React Developer",
+    "track": "frontend",
+    "years_experience": 3.2,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-032",
+    "name": "Ethan Collins",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 6.5,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-033",
+    "name": "Caleb Diaz",
+    "title": "Senior Full Stack Developer",
+    "track": "fullstack",
+    "years_experience": 9.7,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-034",
+    "name": "Ava Cooper",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 1.4,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-035",
+    "name": "Leo Diaz",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 3.1,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-036",
+    "name": "Nisha Park",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 8.5,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-037",
+    "name": "Elena Desai",
+    "title": "Machine Learning Engineer",
+    "track": "ml",
+    "years_experience": 10.5,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-038",
+    "name": "Siddharth Reddy",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 4.0,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-039",
+    "name": "Daniel Reddy",
+    "title": "AI Engineer",
+    "track": "ml",
+    "years_experience": 4.5,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-040",
+    "name": "Nisha Reed",
+    "title": "React Developer",
+    "track": "frontend",
+    "years_experience": 4.2,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-041",
+    "name": "Kabir Malhotra",
+    "title": "Full Stack Engineer",
+    "track": "fullstack",
+    "years_experience": 7.4,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-042",
+    "name": "Audrey Brooks",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 6.4,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-043",
+    "name": "Ethan Rivera",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 2.6,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-044",
+    "name": "Noah Iyer",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 1.4,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-045",
+    "name": "Caleb Gupta",
+    "title": "Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 7.7,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-046",
+    "name": "Gabriel Bhat",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 5.8,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-047",
+    "name": "Owen Bennett",
+    "title": "Platform Engineer",
+    "track": "backend",
+    "years_experience": 5.4,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-048",
+    "name": "Henry Kim",
+    "title": "Platform Engineer",
+    "track": "backend",
+    "years_experience": 1.3,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-049",
+    "name": "Sophia Collins",
+    "title": "React Developer",
+    "track": "frontend",
+    "years_experience": 1.6,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-050",
+    "name": "Nora Patel",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 1.4,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-051",
+    "name": "Noah Desai",
+    "title": "Machine Learning Engineer",
+    "track": "ml",
+    "years_experience": 2.9,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-052",
+    "name": "Zoe Rao",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 9.8,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-053",
+    "name": "Noah Collins",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 4.6,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-054",
+    "name": "Vikram Ward",
+    "title": "Senior Full Stack Developer",
+    "track": "fullstack",
+    "years_experience": 7.6,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-055",
+    "name": "Maya Brooks",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 10.5,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-056",
+    "name": "Aditya Iyer",
+    "title": "Full Stack Engineer",
+    "track": "fullstack",
+    "years_experience": 7.1,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-057",
+    "name": "Isaac Rivera",
+    "title": "Software Engineer",
+    "track": "fullstack",
+    "years_experience": 8.0,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-058",
+    "name": "Ishita Morgan",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 3.0,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-059",
+    "name": "Julian Menon",
+    "title": "Senior Frontend Developer",
+    "track": "frontend",
+    "years_experience": 6.3,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-060",
+    "name": "Arjun Hayes",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 6.6,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-061",
+    "name": "Priya Ward",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 2.4,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-062",
+    "name": "Hannah Diaz",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 3.1,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-063",
+    "name": "Oliver Perry",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 7.6,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-064",
+    "name": "Daniel Perry",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 5.0,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-065",
+    "name": "Mateo Sanders",
+    "title": "Senior Data Scientist",
+    "track": "ml",
+    "years_experience": 6.8,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-066",
+    "name": "Aditya Price",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 3.1,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-067",
+    "name": "Ananya Mehta",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 9.5,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-068",
+    "name": "Natalie Reed",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 4.6,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-069",
+    "name": "Stella Patel",
+    "title": "Senior Data Scientist",
+    "track": "ml",
+    "years_experience": 1.6,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-070",
+    "name": "Elena Rivera",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 4.9,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-071",
+    "name": "Audrey Nguyen",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 10.2,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-072",
+    "name": "Hannah Menon",
+    "title": "AI Engineer",
+    "track": "ml",
+    "years_experience": 4.6,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-073",
+    "name": "Rohan Bell",
+    "title": "Senior Full Stack Developer",
+    "track": "fullstack",
+    "years_experience": 7.8,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-074",
+    "name": "Mateo Patel",
+    "title": "Applied Scientist",
+    "track": "ml",
+    "years_experience": 2.0,
+    "location": "Austin, TX"
+  },
+  {
+    "candidate_id": "CAND-075",
+    "name": "Henry Reed",
+    "title": "Web Application Engineer",
+    "track": "fullstack",
+    "years_experience": 7.0,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-076",
+    "name": "Henry Singh",
+    "title": "Machine Learning Engineer",
+    "track": "ml",
+    "years_experience": 8.1,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-077",
+    "name": "Chloe Reed",
+    "title": "Senior Frontend Developer",
+    "track": "frontend",
+    "years_experience": 4.0,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-078",
+    "name": "Isaac Turner",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 3.8,
+    "location": "San Francisco, CA"
+  },
+  {
+    "candidate_id": "CAND-079",
+    "name": "Ishita Kapoor",
+    "title": "Applied Scientist",
+    "track": "ml",
+    "years_experience": 5.2,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-080",
+    "name": "Mia Mehta",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 8.9,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-081",
+    "name": "Aarav Reddy",
+    "title": "Platform Engineer",
+    "track": "backend",
+    "years_experience": 5.9,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-082",
+    "name": "Ava Reddy",
+    "title": "Senior Frontend Developer",
+    "track": "frontend",
+    "years_experience": 5.9,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-083",
+    "name": "Aditya Turner",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 6.8,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-084",
+    "name": "Nora Hayes",
+    "title": "Applied Scientist",
+    "track": "ml",
+    "years_experience": 2.3,
+    "location": "Bengaluru, India"
+  },
+  {
+    "candidate_id": "CAND-085",
+    "name": "Mateo Carter",
+    "title": "AI Engineer",
+    "track": "ml",
+    "years_experience": 6.1,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-086",
+    "name": "Hannah Mehta",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 9.2,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-087",
+    "name": "Henry Ward",
+    "title": "Full Stack Engineer",
+    "track": "fullstack",
+    "years_experience": 4.8,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-088",
+    "name": "Ethan Desai",
+    "title": "Backend Engineer",
+    "track": "backend",
+    "years_experience": 9.8,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-089",
+    "name": "Ananya Malhotra",
+    "title": "Senior Frontend Developer",
+    "track": "frontend",
+    "years_experience": 1.7,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-090",
+    "name": "Leo Das",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 1.8,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-091",
+    "name": "Leah Powell",
+    "title": "Senior Data Scientist",
+    "track": "ml",
+    "years_experience": 3.8,
+    "location": "Boston, MA"
+  },
+  {
+    "candidate_id": "CAND-092",
+    "name": "Noah Sharma",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 1.4,
+    "location": "Seattle, WA"
+  },
+  {
+    "candidate_id": "CAND-093",
+    "name": "Arjun Nair",
+    "title": "Staff Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 3.9,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-094",
+    "name": "Claire Malhotra",
+    "title": "UI Engineer",
+    "track": "frontend",
+    "years_experience": 1.6,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-095",
+    "name": "Chloe Gupta",
+    "title": "Frontend Engineer",
+    "track": "frontend",
+    "years_experience": 8.6,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-096",
+    "name": "Kavya Rao",
+    "title": "Senior Full Stack Developer",
+    "track": "fullstack",
+    "years_experience": 8.2,
+    "location": "Denver, CO"
+  },
+  {
+    "candidate_id": "CAND-097",
+    "name": "Daniel Bhat",
+    "title": "Applied Scientist",
+    "track": "ml",
+    "years_experience": 5.4,
+    "location": "Remote (US)"
+  },
+  {
+    "candidate_id": "CAND-098",
+    "name": "Ethan Hayes",
+    "title": "React Developer",
+    "track": "frontend",
+    "years_experience": 4.0,
+    "location": "Chicago, IL"
+  },
+  {
+    "candidate_id": "CAND-099",
+    "name": "Audrey Reddy",
+    "title": "Senior Frontend Developer",
+    "track": "frontend",
+    "years_experience": 1.1,
+    "location": "New York, NY"
+  },
+  {
+    "candidate_id": "CAND-100",
+    "name": "Rohan Sanders",
+    "title": "API Engineer",
+    "track": "backend",
+    "years_experience": 5.7,
+    "location": "Boston, MA"
+  }
+]

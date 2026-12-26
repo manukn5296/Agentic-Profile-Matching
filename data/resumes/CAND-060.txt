@@ -1,0 +1,28 @@
+Candidate ID: CAND-060
+Name: Arjun Hayes
+Email: arjun.hayes60@example.com
+Title: API Engineer
+Location: Bengaluru, India
+Total Experience: 6.6 years
+Primary Track: backend
+Education: B.S. in Information Systems, UC Berkeley
+
+SUMMARY
+API Engineer with 6.6 years of experience specializing in Docker, REST APIs, PostgreSQL, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Docker, REST APIs, PostgreSQL, SQL, Python, Distributed Systems, Go, Kafka, GraphQL, Terraform, Java, Redis, Microservices
+
+EXPERIENCE
+- API Engineer at Northstar Systems (2023 - Present)
+  * Architected and delivered production features using Redis, Docker, Terraform.
+  * Improved core workflow latency and reliability by 48% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- API Engineer at CoreStack (2019 - 2023)
+  * Architected and delivered production features using Java, SQL, Docker.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable backend application using Docker, REST APIs, PostgreSQL.
+- Automated monitoring and deployment workflows incorporating Redis, Microservices.

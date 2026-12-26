@@ -1,0 +1,8 @@
+google-genai
+langgraph
+langchain-core
+python-dotenv
+typing_extensions
+requests
+gradio>=5.0.0
+pypdf>=5.0.0

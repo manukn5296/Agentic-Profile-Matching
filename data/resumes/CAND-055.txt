@@ -1,0 +1,32 @@
+Candidate ID: CAND-055
+Name: Maya Brooks
+Email: maya.brooks55@example.com
+Title: UI Engineer
+Location: Boston, MA
+Total Experience: 10.5 years
+Primary Track: frontend
+Education: B.Tech in Software Engineering, University of Washington
+
+SUMMARY
+UI Engineer with 10.5 years of experience specializing in CSS, HTML, TypeScript, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, HTML, TypeScript, React, JavaScript, Web Performance, CI/CD, Redux, Vite, REST APIs, Docker, Storybook
+
+EXPERIENCE
+- UI Engineer at CoreStack (2024 - Present)
+  * Architected and delivered production features using CI/CD, Vite, CSS.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- UI Engineer at FinEdge (2022 - 2024)
+  * Architected and delivered production features using TypeScript, Storybook, Web Performance.
+  * Improved core workflow latency and reliability by 32% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- UI Engineer at FinEdge (2016 - 2022)
+  * Architected and delivered production features using HTML, JavaScript, React.
+  * Improved core workflow latency and reliability by 35% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, HTML, TypeScript.
+- Automated monitoring and deployment workflows incorporating Docker, Storybook.

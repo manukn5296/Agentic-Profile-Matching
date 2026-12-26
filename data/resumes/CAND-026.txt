@@ -1,0 +1,32 @@
+Candidate ID: CAND-026
+Name: Leah Ward
+Email: leah.ward26@example.com
+Title: Software Engineer
+Location: Austin, TX
+Total Experience: 10.5 years
+Primary Track: fullstack
+Education: B.S. in Electrical Engineering, IIT Bombay
+
+SUMMARY
+Software Engineer with 10.5 years of experience specializing in SQL, React, Python, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, React, Python, JavaScript, GraphQL, MongoDB, Git, Redis, Node.js, FastAPI, Next.js, Terraform, Kubernetes
+
+EXPERIENCE
+- Software Engineer at Veridian Labs (2022 - Present)
+  * Architected and delivered production features using Redis, React, MongoDB.
+  * Improved core workflow latency and reliability by 34% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Software Engineer at Vanguard Digital (2021 - 2022)
+  * Architected and delivered production features using Node.js, SQL, Next.js.
+  * Improved core workflow latency and reliability by 52% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Software Engineer at Loomis Software (2016 - 2021)
+  * Architected and delivered production features using SQL, JavaScript, Node.js.
+  * Improved core workflow latency and reliability by 41% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using SQL, React, Python.
+- Automated monitoring and deployment workflows incorporating Terraform, Kubernetes.

@@ -1,0 +1,24 @@
+Candidate ID: CAND-034
+Name: Ava Cooper
+Email: ava.cooper34@example.com
+Title: Backend Engineer
+Location: Austin, TX
+Total Experience: 1.4 years
+Primary Track: backend
+Education: B.S. in Information Systems, BITS Pilani
+
+SUMMARY
+Backend Engineer with 1.4 years of experience specializing in REST APIs, Python, Docker, Django. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+REST APIs, Python, Docker, Django, AWS, FastAPI, Redis, Kubernetes, Kafka
+
+EXPERIENCE
+- Backend Engineer at CoreStack (2025 - Present)
+  * Architected and delivered production features using Redis, Python, Kafka.
+  * Improved core workflow latency and reliability by 49% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable backend application using REST APIs, Python, Docker.
+- Automated monitoring and deployment workflows incorporating Kubernetes, Kafka.

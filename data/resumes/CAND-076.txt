@@ -1,0 +1,32 @@
+Candidate ID: CAND-076
+Name: Henry Singh
+Email: henry.singh76@example.com
+Title: Machine Learning Engineer
+Location: Denver, CO
+Total Experience: 8.1 years
+Primary Track: ml
+Education: M.S. in Data Science, UIUC
+
+SUMMARY
+Machine Learning Engineer with 8.1 years of experience specializing in Python, SQL, Statistics, Machine Learning. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Python, SQL, Statistics, Machine Learning, LangGraph, Kubernetes, Vector Databases, FastAPI
+
+EXPERIENCE
+- Machine Learning Engineer at Nimbus Cloud (2023 - Present)
+  * Architected and delivered production features using LangGraph, Vector Databases, Machine Learning.
+  * Improved core workflow latency and reliability by 49% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Machine Learning Engineer at Vanguard Digital (2020 - 2023)
+  * Architected and delivered production features using Vector Databases, SQL, Kubernetes.
+  * Improved core workflow latency and reliability by 42% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Machine Learning Engineer at FinEdge (2018 - 2020)
+  * Architected and delivered production features using Machine Learning, Kubernetes, Python.
+  * Improved core workflow latency and reliability by 23% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable ml application using Python, SQL, Statistics.
+- Automated monitoring and deployment workflows incorporating Vector Databases, FastAPI.

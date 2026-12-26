@@ -1,0 +1,24 @@
+Candidate ID: CAND-069
+Name: Stella Patel
+Email: stella.patel69@example.com
+Title: Senior Data Scientist
+Location: Seattle, WA
+Total Experience: 1.6 years
+Primary Track: ml
+Education: B.S. in Computer Science, University of Washington
+
+SUMMARY
+Senior Data Scientist with 1.6 years of experience specializing in SQL, Python, Statistics, Machine Learning. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, Python, Statistics, Machine Learning, PyTorch, MLOps, RAG, Docker, FastAPI
+
+EXPERIENCE
+- Senior Data Scientist at FinEdge (2024 - Present)
+  * Architected and delivered production features using Machine Learning, MLOps, PyTorch.
+  * Improved core workflow latency and reliability by 38% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable ml application using SQL, Python, Statistics.
+- Automated monitoring and deployment workflows incorporating Docker, FastAPI.

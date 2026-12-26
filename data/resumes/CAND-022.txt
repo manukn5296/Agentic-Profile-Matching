@@ -1,0 +1,32 @@
+Candidate ID: CAND-022
+Name: Gabriel Kulkarni
+Email: gabriel.kulkarni22@example.com
+Title: UI Engineer
+Location: Chicago, IL
+Total Experience: 6.3 years
+Primary Track: frontend
+Education: B.S. in Computer Science, BITS Pilani
+
+SUMMARY
+UI Engineer with 6.3 years of experience specializing in CSS, JavaScript, TypeScript, HTML. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, JavaScript, TypeScript, HTML, Storybook, Jest, Docker, Tailwind CSS, Redux, REST APIs, Cypress
+
+EXPERIENCE
+- UI Engineer at Solstice Commerce (2024 - Present)
+  * Architected and delivered production features using HTML, Tailwind CSS, Storybook.
+  * Improved core workflow latency and reliability by 51% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- UI Engineer at Atlas Analytics (2021 - 2024)
+  * Architected and delivered production features using HTML, Storybook, Cypress.
+  * Improved core workflow latency and reliability by 41% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- UI Engineer at FinEdge (2020 - 2021)
+  * Architected and delivered production features using CSS, Redux, TypeScript.
+  * Improved core workflow latency and reliability by 35% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, JavaScript, TypeScript.
+- Automated monitoring and deployment workflows incorporating REST APIs, Cypress.

@@ -1,0 +1,28 @@
+Candidate ID: CAND-091
+Name: Leah Powell
+Email: leah.powell91@example.com
+Title: Senior Data Scientist
+Location: Boston, MA
+Total Experience: 3.8 years
+Primary Track: ml
+Education: M.S. in Data Science, UC Berkeley
+
+SUMMARY
+Senior Data Scientist with 3.8 years of experience specializing in SQL, Statistics, Python, RAG. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, Statistics, Python, RAG, MLOps, AWS, Kubernetes, Scikit-learn
+
+EXPERIENCE
+- Senior Data Scientist at CoreStack (2023 - Present)
+  * Architected and delivered production features using Kubernetes, Scikit-learn, MLOps.
+  * Improved core workflow latency and reliability by 44% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Data Scientist at BrightPath Health (2022 - 2023)
+  * Architected and delivered production features using Scikit-learn, Kubernetes, SQL.
+  * Improved core workflow latency and reliability by 19% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable ml application using SQL, Statistics, Python.
+- Automated monitoring and deployment workflows incorporating Kubernetes, Scikit-learn.

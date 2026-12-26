@@ -1,0 +1,32 @@
+Candidate ID: CAND-065
+Name: Mateo Sanders
+Email: mateo.sanders65@example.com
+Title: Senior Data Scientist
+Location: Austin, TX
+Total Experience: 6.8 years
+Primary Track: ml
+Education: B.S. in Electrical Engineering, UT Austin
+
+SUMMARY
+Senior Data Scientist with 6.8 years of experience specializing in SQL, Machine Learning, Python, PyTorch. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, Machine Learning, Python, PyTorch, Statistics, LLMs, Evaluation, MLOps, LangGraph, RAG, TensorFlow, LangChain
+
+EXPERIENCE
+- Senior Data Scientist at Harbor Logistics (2023 - Present)
+  * Architected and delivered production features using Statistics, RAG, TensorFlow.
+  * Improved core workflow latency and reliability by 18% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Data Scientist at Northstar Systems (2020 - 2023)
+  * Architected and delivered production features using SQL, TensorFlow, Machine Learning.
+  * Improved core workflow latency and reliability by 47% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Data Scientist at BrightPath Health (2019 - 2020)
+  * Architected and delivered production features using Evaluation, TensorFlow, LangGraph.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable ml application using SQL, Machine Learning, Python.
+- Automated monitoring and deployment workflows incorporating TensorFlow, LangChain.

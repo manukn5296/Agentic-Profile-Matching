@@ -1,0 +1,19 @@
+Title: Senior Full Stack Engineer (Python / React)
+Location: New York, NY (Hybrid) or Remote (US)
+Experience: 4+ years
+
+About the Role:
+Join our platform team to design APIs, build responsive React interfaces, and scale data-intensive customer workflows.
+
+Must-Have Requirements:
+- 4+ years of full stack engineering experience
+- Proficiency in Python and React
+- Strong SQL and PostgreSQL knowledge
+- Experience with REST APIs and FastAPI or Django
+- Familiarity with Docker and Git
+
+Nice-to-Have:
+- TypeScript and Next.js
+- GraphQL APIs
+- AWS and Kubernetes
+- Redis caching and CI/CD pipelines

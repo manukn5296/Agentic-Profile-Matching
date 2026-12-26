@@ -1,0 +1,24 @@
+Candidate ID: CAND-049
+Name: Sophia Collins
+Email: sophia.collins49@example.com
+Title: React Developer
+Location: Chicago, IL
+Total Experience: 1.6 years
+Primary Track: frontend
+Education: M.S. in Computer Science, Georgia Tech
+
+SUMMARY
+React Developer with 1.6 years of experience specializing in CSS, React, JavaScript, HTML. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, React, JavaScript, HTML, Jest, CI/CD, Webpack, Next.js, Accessibility, Cypress, Tailwind CSS, AWS
+
+EXPERIENCE
+- React Developer at Kinetic Studio (2024 - Present)
+  * Architected and delivered production features using React, Accessibility, Tailwind CSS.
+  * Improved core workflow latency and reliability by 50% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, React, JavaScript.
+- Automated monitoring and deployment workflows incorporating Tailwind CSS, AWS.

@@ -1,0 +1,27 @@
+Candidate ID: CAND-031
+Name: Riya Collins
+Email: riya.collins31@example.com
+Title: React Developer
+Location: Austin, TX
+Total Experience: 3.2 years
+Primary Track: frontend
+Education: B.Tech in Software Engineering, University of Michigan
+
+SUMMARY
+React Developer with 3.2 years of experience specializing in HTML, JavaScript, CSS, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, JavaScript, CSS, React, TypeScript, Accessibility, Web Performance, Storybook, GraphQL, Redux, Vite
+
+EXPERIENCE
+- React Developer at Gridline AI (2023 - Present)
+  * Architected and delivered production features using Storybook, TypeScript, React.
+  * Improved core workflow latency and reliability by 42% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, JavaScript, CSS.
+- Automated monitoring and deployment workflows incorporating Redux, Vite.
+
+CERTIFICATIONS
+- Meta Front-End Developer Certificate

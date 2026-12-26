@@ -1,0 +1,24 @@
+Candidate ID: CAND-011
+Name: Elena Reddy
+Email: elena.reddy11@example.com
+Title: Senior Backend Developer
+Location: Bengaluru, India
+Total Experience: 2.1 years
+Primary Track: backend
+Education: B.S. in Computer Science, Georgia Tech
+
+SUMMARY
+Senior Backend Developer with 2.1 years of experience specializing in Docker, SQL, REST APIs, Microservices. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Docker, SQL, REST APIs, Microservices, GCP, Django, CI/CD, Kafka, GraphQL, System Design, Kubernetes, FastAPI
+
+EXPERIENCE
+- Senior Backend Developer at Gridline AI (2024 - Present)
+  * Architected and delivered production features using Docker, FastAPI, Django.
+  * Improved core workflow latency and reliability by 26% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable backend application using Docker, SQL, REST APIs.
+- Automated monitoring and deployment workflows incorporating Kubernetes, FastAPI.

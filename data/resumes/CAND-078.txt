@@ -1,0 +1,35 @@
+Candidate ID: CAND-078
+Name: Isaac Turner
+Email: isaac.turner78@example.com
+Title: API Engineer
+Location: San Francisco, CA
+Total Experience: 3.8 years
+Primary Track: backend
+Education: B.Tech in Software Engineering, IIT Bombay
+
+SUMMARY
+API Engineer with 3.8 years of experience specializing in Docker, SQL, PostgreSQL, Python. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Docker, SQL, PostgreSQL, Python, Terraform, Redis, FastAPI, GraphQL
+
+EXPERIENCE
+- API Engineer at BrightPath Health (2025 - Present)
+  * Architected and delivered production features using FastAPI, PostgreSQL, Python.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- API Engineer at Kinetic Studio (2024 - 2025)
+  * Architected and delivered production features using Terraform, SQL, Redis.
+  * Improved core workflow latency and reliability by 49% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- API Engineer at Solstice Commerce (2022 - 2024)
+  * Architected and delivered production features using GraphQL, Docker, SQL.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable backend application using Docker, SQL, PostgreSQL.
+- Automated monitoring and deployment workflows incorporating FastAPI, GraphQL.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

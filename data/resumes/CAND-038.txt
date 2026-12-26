@@ -1,0 +1,31 @@
+Candidate ID: CAND-038
+Name: Siddharth Reddy
+Email: siddharth.reddy38@example.com
+Title: Software Engineer
+Location: Boston, MA
+Total Experience: 4.0 years
+Primary Track: fullstack
+Education: M.S. in Computer Science, BITS Pilani
+
+SUMMARY
+Software Engineer with 4.0 years of experience specializing in Python, SQL, React, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Python, SQL, React, JavaScript, Git, Node.js, Terraform, GraphQL, Next.js, MongoDB
+
+EXPERIENCE
+- Software Engineer at Atlas Analytics (2023 - Present)
+  * Architected and delivered production features using Terraform, Node.js, MongoDB.
+  * Improved core workflow latency and reliability by 21% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Software Engineer at FinEdge (2022 - 2023)
+  * Architected and delivered production features using Node.js, SQL, JavaScript.
+  * Improved core workflow latency and reliability by 27% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using Python, SQL, React.
+- Automated monitoring and deployment workflows incorporating Next.js, MongoDB.
+
+CERTIFICATIONS
+- Certified Kubernetes Application Developer

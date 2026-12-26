@@ -1,0 +1,28 @@
+Candidate ID: CAND-100
+Name: Rohan Sanders
+Email: rohan.sanders100@example.com
+Title: API Engineer
+Location: Boston, MA
+Total Experience: 5.7 years
+Primary Track: backend
+Education: B.Tech in Software Engineering, NYU
+
+SUMMARY
+API Engineer with 5.7 years of experience specializing in REST APIs, SQL, Docker, Python. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+REST APIs, SQL, Docker, Python, System Design, FastAPI, Microservices, GraphQL, Kubernetes, Distributed Systems, Go, Django, Kafka
+
+EXPERIENCE
+- API Engineer at Veridian Labs (2022 - Present)
+  * Architected and delivered production features using SQL, System Design, Microservices.
+  * Improved core workflow latency and reliability by 26% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- API Engineer at Solstice Commerce (2020 - 2022)
+  * Architected and delivered production features using Go, Kubernetes, Python.
+  * Improved core workflow latency and reliability by 52% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable backend application using REST APIs, SQL, Docker.
+- Automated monitoring and deployment workflows incorporating Django, Kafka.

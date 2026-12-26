@@ -1,0 +1,27 @@
+Candidate ID: CAND-077
+Name: Chloe Reed
+Email: chloe.reed77@example.com
+Title: Senior Frontend Developer
+Location: Boston, MA
+Total Experience: 4.0 years
+Primary Track: frontend
+Education: M.S. in Computer Science, Georgia Tech
+
+SUMMARY
+Senior Frontend Developer with 4.0 years of experience specializing in React, JavaScript, TypeScript, Node.js. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, JavaScript, TypeScript, Node.js, REST APIs, Jest, Redux
+
+EXPERIENCE
+- Senior Frontend Developer at Atlas Analytics (2022 - Present)
+  * Architected and delivered production features using React, Redux, TypeScript.
+  * Improved core workflow latency and reliability by 23% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable frontend application using React, JavaScript, TypeScript.
+- Automated monitoring and deployment workflows incorporating Jest, Redux.
+
+CERTIFICATIONS
+- Meta Front-End Developer Certificate

@@ -1,0 +1,27 @@
+Candidate ID: CAND-048
+Name: Henry Kim
+Email: henry.kim48@example.com
+Title: Platform Engineer
+Location: Seattle, WA
+Total Experience: 1.3 years
+Primary Track: backend
+Education: B.S. in Computer Science, IIT Bombay
+
+SUMMARY
+Platform Engineer with 1.3 years of experience specializing in PostgreSQL, SQL, Python, Go. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+PostgreSQL, SQL, Python, Go, Microservices, Kubernetes, CI/CD, FastAPI, GraphQL, GCP, System Design, AWS
+
+EXPERIENCE
+- Platform Engineer at Loomis Software (2025 - Present)
+  * Architected and delivered production features using SQL, Microservices, Go.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable backend application using PostgreSQL, SQL, Python.
+- Automated monitoring and deployment workflows incorporating System Design, AWS.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

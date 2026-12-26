@@ -1,0 +1,32 @@
+Candidate ID: CAND-095
+Name: Chloe Gupta
+Email: chloe.gupta95@example.com
+Title: Frontend Engineer
+Location: Denver, CO
+Total Experience: 8.6 years
+Primary Track: frontend
+Education: M.S. in Computer Science, UT Austin
+
+SUMMARY
+Frontend Engineer with 8.6 years of experience specializing in HTML, TypeScript, CSS, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, TypeScript, CSS, React, JavaScript, Web Performance, Jest, AWS, Redux, Accessibility, Cypress, REST APIs, Storybook, Next.js
+
+EXPERIENCE
+- Frontend Engineer at Vanguard Digital (2025 - Present)
+  * Architected and delivered production features using TypeScript, AWS, JavaScript.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Frontend Engineer at Clearview Data (2024 - 2025)
+  * Architected and delivered production features using HTML, Web Performance, React.
+  * Improved core workflow latency and reliability by 36% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Frontend Engineer at FinEdge (2017 - 2024)
+  * Architected and delivered production features using REST APIs, Accessibility, React.
+  * Improved core workflow latency and reliability by 47% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, TypeScript, CSS.
+- Automated monitoring and deployment workflows incorporating Storybook, Next.js.

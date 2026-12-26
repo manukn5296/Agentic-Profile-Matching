@@ -1,0 +1,35 @@
+Candidate ID: CAND-014
+Name: Isaac Morgan
+Email: isaac.morgan14@example.com
+Title: Full Stack Engineer
+Location: Boston, MA
+Total Experience: 9.5 years
+Primary Track: fullstack
+Education: B.Tech in Software Engineering, UIUC
+
+SUMMARY
+Full Stack Engineer with 9.5 years of experience specializing in React, SQL, REST APIs, Kubernetes. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, SQL, REST APIs, Kubernetes, Next.js, Terraform, Redis, CI/CD, Django
+
+EXPERIENCE
+- Full Stack Engineer at Harbor Logistics (2023 - Present)
+  * Architected and delivered production features using SQL, Next.js, CI/CD.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Full Stack Engineer at Vanguard Digital (2020 - 2023)
+  * Architected and delivered production features using Next.js, REST APIs, SQL.
+  * Improved core workflow latency and reliability by 44% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Full Stack Engineer at BrightPath Health (2016 - 2020)
+  * Architected and delivered production features using Next.js, Redis, Django.
+  * Improved core workflow latency and reliability by 18% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using React, SQL, REST APIs.
+- Automated monitoring and deployment workflows incorporating CI/CD, Django.
+
+CERTIFICATIONS
+- DeepLearning.AI Generative AI Specialist

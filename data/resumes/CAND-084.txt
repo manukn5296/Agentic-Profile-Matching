@@ -1,0 +1,24 @@
+Candidate ID: CAND-084
+Name: Nora Hayes
+Email: nora.hayes84@example.com
+Title: Applied Scientist
+Location: Bengaluru, India
+Total Experience: 2.3 years
+Primary Track: ml
+Education: B.S. in Electrical Engineering, NYU
+
+SUMMARY
+Applied Scientist with 2.3 years of experience specializing in Statistics, Python, PyTorch, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Statistics, Python, PyTorch, SQL, MLOps, LLMs, RAG, NLP, Docker, AWS, Evaluation
+
+EXPERIENCE
+- Applied Scientist at Clearview Data (2024 - Present)
+  * Architected and delivered production features using NLP, PyTorch, Python.
+  * Improved core workflow latency and reliability by 19% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable ml application using Statistics, Python, PyTorch.
+- Automated monitoring and deployment workflows incorporating AWS, Evaluation.

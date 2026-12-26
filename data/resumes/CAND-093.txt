@@ -1,0 +1,28 @@
+Candidate ID: CAND-093
+Name: Arjun Nair
+Email: arjun.nair93@example.com
+Title: Staff Frontend Engineer
+Location: New York, NY
+Total Experience: 3.9 years
+Primary Track: frontend
+Education: B.S. in Computer Science, University of Washington
+
+SUMMARY
+Staff Frontend Engineer with 3.9 years of experience specializing in TypeScript, React, HTML, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+TypeScript, React, HTML, JavaScript, AWS, Redux, Vite, Accessibility, REST APIs, Next.js, Jest, GraphQL, Docker
+
+EXPERIENCE
+- Staff Frontend Engineer at Crestline Tech (2024 - Present)
+  * Architected and delivered production features using Redux, REST APIs, GraphQL.
+  * Improved core workflow latency and reliability by 34% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Frontend Engineer at Kinetic Studio (2022 - 2024)
+  * Architected and delivered production features using HTML, GraphQL, AWS.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable frontend application using TypeScript, React, HTML.
+- Automated monitoring and deployment workflows incorporating GraphQL, Docker.

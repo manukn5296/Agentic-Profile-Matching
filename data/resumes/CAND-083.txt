@@ -1,0 +1,31 @@
+Candidate ID: CAND-083
+Name: Aditya Turner
+Email: aditya.turner83@example.com
+Title: Staff Frontend Engineer
+Location: Boston, MA
+Total Experience: 6.8 years
+Primary Track: frontend
+Education: B.S. in Computer Science, UT Austin
+
+SUMMARY
+Staff Frontend Engineer with 6.8 years of experience specializing in JavaScript, CSS, TypeScript, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+JavaScript, CSS, TypeScript, React, HTML, GraphQL, Web Performance, CI/CD, Cypress
+
+EXPERIENCE
+- Staff Frontend Engineer at CoreStack (2023 - Present)
+  * Architected and delivered production features using Cypress, Web Performance, React.
+  * Improved core workflow latency and reliability by 26% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Frontend Engineer at Loomis Software (2019 - 2023)
+  * Architected and delivered production features using TypeScript, CI/CD, GraphQL.
+  * Improved core workflow latency and reliability by 52% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using JavaScript, CSS, TypeScript.
+- Automated monitoring and deployment workflows incorporating CI/CD, Cypress.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

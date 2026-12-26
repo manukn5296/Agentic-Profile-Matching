@@ -1,0 +1,28 @@
+Candidate ID: CAND-018
+Name: Henry Morris
+Email: henry.morris18@example.com
+Title: Machine Learning Engineer
+Location: Remote (US)
+Total Experience: 3.8 years
+Primary Track: ml
+Education: B.S. in Information Systems, University of Washington
+
+SUMMARY
+Machine Learning Engineer with 3.8 years of experience specializing in Statistics, PyTorch, SQL, Python. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Statistics, PyTorch, SQL, Python, LangChain, NLP, MLOps, TensorFlow, FastAPI, LangGraph, AWS
+
+EXPERIENCE
+- Machine Learning Engineer at Nimbus Cloud (2024 - Present)
+  * Architected and delivered production features using MLOps, LangGraph, Statistics.
+  * Improved core workflow latency and reliability by 23% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Machine Learning Engineer at CoreStack (2022 - 2024)
+  * Architected and delivered production features using TensorFlow, SQL, Statistics.
+  * Improved core workflow latency and reliability by 34% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable ml application using Statistics, PyTorch, SQL.
+- Automated monitoring and deployment workflows incorporating LangGraph, AWS.

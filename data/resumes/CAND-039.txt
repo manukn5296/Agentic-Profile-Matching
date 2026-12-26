@@ -1,0 +1,27 @@
+Candidate ID: CAND-039
+Name: Daniel Reddy
+Email: daniel.reddy39@example.com
+Title: AI Engineer
+Location: Denver, CO
+Total Experience: 4.5 years
+Primary Track: ml
+Education: B.Tech in Software Engineering, Carnegie Mellon University
+
+SUMMARY
+AI Engineer with 4.5 years of experience specializing in PyTorch, SQL, Machine Learning, Python. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+PyTorch, SQL, Machine Learning, Python, Kubernetes, AWS, Spark, LangChain, TensorFlow, LLMs, Vector Databases, Docker
+
+EXPERIENCE
+- AI Engineer at PulsePay (2022 - Present)
+  * Architected and delivered production features using Machine Learning, Vector Databases, PyTorch.
+  * Improved core workflow latency and reliability by 23% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable ml application using PyTorch, SQL, Machine Learning.
+- Automated monitoring and deployment workflows incorporating Vector Databases, Docker.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

@@ -1,0 +1,35 @@
+Candidate ID: CAND-088
+Name: Ethan Desai
+Email: ethan.desai88@example.com
+Title: Backend Engineer
+Location: New York, NY
+Total Experience: 9.8 years
+Primary Track: backend
+Education: B.S. in Computer Science, Carnegie Mellon University
+
+SUMMARY
+Backend Engineer with 9.8 years of experience specializing in REST APIs, Python, SQL, Django. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+REST APIs, Python, SQL, Django, CI/CD, FastAPI, Terraform, Microservices, GraphQL, Distributed Systems
+
+EXPERIENCE
+- Backend Engineer at Veridian Labs (2024 - Present)
+  * Architected and delivered production features using Terraform, CI/CD, Django.
+  * Improved core workflow latency and reliability by 45% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Backend Engineer at Nimbus Cloud (2023 - 2024)
+  * Architected and delivered production features using Django, Microservices, Python.
+  * Improved core workflow latency and reliability by 26% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Backend Engineer at Northstar Systems (2016 - 2023)
+  * Architected and delivered production features using GraphQL, Microservices, REST APIs.
+  * Improved core workflow latency and reliability by 18% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable backend application using REST APIs, Python, SQL.
+- Automated monitoring and deployment workflows incorporating GraphQL, Distributed Systems.
+
+CERTIFICATIONS
+- Google Cloud Professional Developer

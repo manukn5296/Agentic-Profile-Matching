@@ -1,0 +1,20 @@
+Title: Senior Frontend Engineer (React & TypeScript)
+Location: Remote (US) or San Francisco, CA
+Experience: 4+ years
+
+About the Role:
+We are looking for a Senior Frontend Engineer to lead the development of our customer-facing analytics platform. You will partner closely with design and backend teams to ship fast, accessible, maintainable web applications.
+
+Must-Have Requirements:
+- 4+ years of professional software engineering experience
+- Strong proficiency in React, TypeScript, and JavaScript
+- Solid experience with HTML, CSS, and modern state management (Redux or equivalent)
+- Experience building and consuming REST APIs
+- Experience with automated testing (Jest or Cypress)
+
+Nice-to-Have:
+- Experience with Next.js and server-side rendering
+- GraphQL client architecture experience
+- Cloud deployment exposure (AWS, Docker, CI/CD)
+- Strong focus on Web Performance and Accessibility
+- Tailwind CSS or design-system experience (Storybook)

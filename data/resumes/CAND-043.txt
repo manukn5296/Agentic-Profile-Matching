@@ -1,0 +1,24 @@
+Candidate ID: CAND-043
+Name: Ethan Rivera
+Email: ethan.rivera43@example.com
+Title: Software Engineer
+Location: Seattle, WA
+Total Experience: 2.6 years
+Primary Track: fullstack
+Education: B.S. in Electrical Engineering, Georgia Tech
+
+SUMMARY
+Software Engineer with 2.6 years of experience specializing in React, Python, JavaScript, Docker. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, Python, JavaScript, Docker, Terraform, Next.js, AWS, CI/CD, Git, MongoDB, Kubernetes, Node.js
+
+EXPERIENCE
+- Software Engineer at FinEdge (2023 - Present)
+  * Architected and delivered production features using Terraform, MongoDB, React.
+  * Improved core workflow latency and reliability by 40% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using React, Python, JavaScript.
+- Automated monitoring and deployment workflows incorporating Kubernetes, Node.js.

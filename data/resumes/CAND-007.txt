@@ -1,0 +1,27 @@
+Candidate ID: CAND-007
+Name: Owen Cooper
+Email: owen.cooper7@example.com
+Title: Senior Frontend Developer
+Location: New York, NY
+Total Experience: 1.9 years
+Primary Track: frontend
+Education: M.S. in Computer Science, UT Austin
+
+SUMMARY
+Senior Frontend Developer with 1.9 years of experience specializing in HTML, CSS, TypeScript, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, CSS, TypeScript, React, Tailwind CSS, Next.js, Webpack, Node.js, Cypress, Redux
+
+EXPERIENCE
+- Senior Frontend Developer at CoreStack (2024 - Present)
+  * Architected and delivered production features using Webpack, TypeScript, Tailwind CSS.
+  * Improved core workflow latency and reliability by 47% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, CSS, TypeScript.
+- Automated monitoring and deployment workflows incorporating Cypress, Redux.
+
+CERTIFICATIONS
+- Meta Front-End Developer Certificate

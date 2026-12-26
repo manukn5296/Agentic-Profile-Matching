@@ -1,0 +1,28 @@
+Candidate ID: CAND-066
+Name: Aditya Price
+Email: aditya.price66@example.com
+Title: UI Engineer
+Location: Seattle, WA
+Total Experience: 3.1 years
+Primary Track: frontend
+Education: M.S. in Computer Science, University of Michigan
+
+SUMMARY
+UI Engineer with 3.1 years of experience specializing in TypeScript, HTML, JavaScript, Node.js. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+TypeScript, HTML, JavaScript, Node.js, Webpack, CI/CD, Storybook, Vite, REST APIs, Tailwind CSS
+
+EXPERIENCE
+- UI Engineer at Clearview Data (2025 - Present)
+  * Architected and delivered production features using REST APIs, CI/CD, HTML.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- UI Engineer at Solstice Commerce (2023 - 2025)
+  * Architected and delivered production features using Tailwind CSS, REST APIs, JavaScript.
+  * Improved core workflow latency and reliability by 28% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable frontend application using TypeScript, HTML, JavaScript.
+- Automated monitoring and deployment workflows incorporating REST APIs, Tailwind CSS.

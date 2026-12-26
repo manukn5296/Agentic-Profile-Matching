@@ -1,0 +1,28 @@
+Candidate ID: CAND-053
+Name: Noah Collins
+Email: noah.collins53@example.com
+Title: UI Engineer
+Location: Remote (US)
+Total Experience: 4.6 years
+Primary Track: frontend
+Education: M.S. in Data Science, University of Washington
+
+SUMMARY
+UI Engineer with 4.6 years of experience specializing in CSS, TypeScript, JavaScript, HTML. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, TypeScript, JavaScript, HTML, React, Node.js, Vite, REST APIs, Redux
+
+EXPERIENCE
+- UI Engineer at Harbor Logistics (2022 - Present)
+  * Architected and delivered production features using React, HTML, CSS.
+  * Improved core workflow latency and reliability by 19% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- UI Engineer at Crestline Tech (2021 - 2022)
+  * Architected and delivered production features using Redux, Vite, React.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, TypeScript, JavaScript.
+- Automated monitoring and deployment workflows incorporating REST APIs, Redux.

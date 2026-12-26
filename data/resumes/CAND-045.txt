@@ -1,0 +1,35 @@
+Candidate ID: CAND-045
+Name: Caleb Gupta
+Email: caleb.gupta45@example.com
+Title: Frontend Engineer
+Location: Seattle, WA
+Total Experience: 7.7 years
+Primary Track: frontend
+Education: B.S. in Information Systems, Carnegie Mellon University
+
+SUMMARY
+Frontend Engineer with 7.7 years of experience specializing in CSS, TypeScript, HTML, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, TypeScript, HTML, JavaScript, Accessibility, Webpack, Docker, REST APIs, Cypress, Web Performance, CI/CD, Next.js
+
+EXPERIENCE
+- Frontend Engineer at FinEdge (2022 - Present)
+  * Architected and delivered production features using Accessibility, CI/CD, Web Performance.
+  * Improved core workflow latency and reliability by 27% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Frontend Engineer at CoreStack (2021 - 2022)
+  * Architected and delivered production features using Webpack, Accessibility, Docker.
+  * Improved core workflow latency and reliability by 26% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Frontend Engineer at PulsePay (2018 - 2021)
+  * Architected and delivered production features using Accessibility, Cypress, Docker.
+  * Improved core workflow latency and reliability by 39% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, TypeScript, HTML.
+- Automated monitoring and deployment workflows incorporating CI/CD, Next.js.
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect

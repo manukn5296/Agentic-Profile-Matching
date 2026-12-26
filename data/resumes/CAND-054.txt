@@ -1,0 +1,32 @@
+Candidate ID: CAND-054
+Name: Vikram Ward
+Email: vikram.ward54@example.com
+Title: Senior Full Stack Developer
+Location: Bengaluru, India
+Total Experience: 7.6 years
+Primary Track: fullstack
+Education: B.Tech in Software Engineering, Carnegie Mellon University
+
+SUMMARY
+Senior Full Stack Developer with 7.6 years of experience specializing in React, Python, REST APIs, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, Python, REST APIs, SQL, FastAPI, CI/CD, Docker, Node.js, Redis
+
+EXPERIENCE
+- Senior Full Stack Developer at FinEdge (2023 - Present)
+  * Architected and delivered production features using REST APIs, Redis, Docker.
+  * Improved core workflow latency and reliability by 41% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Full Stack Developer at Atlas Analytics (2021 - 2023)
+  * Architected and delivered production features using SQL, REST APIs, Python.
+  * Improved core workflow latency and reliability by 49% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Full Stack Developer at Kinetic Studio (2018 - 2021)
+  * Architected and delivered production features using Redis, CI/CD, SQL.
+  * Improved core workflow latency and reliability by 26% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using React, Python, REST APIs.
+- Automated monitoring and deployment workflows incorporating Node.js, Redis.

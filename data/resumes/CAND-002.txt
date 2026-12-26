@@ -1,0 +1,29 @@
+Candidate ID: CAND-002
+Name: Jane Alvarez
+Email: jane.alvarez@example.com
+Title: Frontend Engineer
+Location: Remote (US)
+Total Experience: 4.0 years
+Primary Track: frontend
+Education: B.S. in Information Systems, UT Austin
+
+SUMMARY
+Product-minded Frontend Engineer with 4.0 years of experience in React, TypeScript, and GraphQL. Strong cloud deployment background with AWS and Docker, looking to deepen automated E2E testing ownership.
+
+SKILLS
+React, TypeScript, JavaScript, HTML, CSS, GraphQL, AWS, Docker, REST APIs, Storybook, Vite, Tailwind CSS
+
+EXPERIENCE
+- Frontend Engineer at PulsePay (2024 - Present)
+  * Built customer billing portals using React, TypeScript, GraphQL, and Storybook.
+  * Containerized frontend apps with Docker and automated deployments on AWS.
+- UI Developer at Solstice Commerce (2022 - 2024)
+  * Developed responsive checkout flows with React, JavaScript, HTML, CSS, and Tailwind CSS.
+  * Integrated REST APIs for payment status tracking and order management.
+
+PROJECTS
+- GraphQL-powered design token playground deployed on AWS via Docker.
+- Storybook component kit adopted across 4 frontend squads.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

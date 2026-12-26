@@ -1,0 +1,27 @@
+Candidate ID: CAND-061
+Name: Priya Ward
+Email: priya.ward61@example.com
+Title: UI Engineer
+Location: Boston, MA
+Total Experience: 2.4 years
+Primary Track: frontend
+Education: M.S. in Data Science, UIUC
+
+SUMMARY
+UI Engineer with 2.4 years of experience specializing in HTML, CSS, JavaScript, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, CSS, JavaScript, React, TypeScript, Webpack, Storybook, Cypress, Web Performance, Vite
+
+EXPERIENCE
+- UI Engineer at Clearview Data (2024 - Present)
+  * Architected and delivered production features using Web Performance, Webpack, Vite.
+  * Improved core workflow latency and reliability by 34% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, CSS, JavaScript.
+- Automated monitoring and deployment workflows incorporating Web Performance, Vite.
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate

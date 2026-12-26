@@ -1,0 +1,32 @@
+Candidate ID: CAND-004
+Name: Nisha Sanders
+Email: nisha.sanders4@example.com
+Title: UI Engineer
+Location: Seattle, WA
+Total Experience: 7.2 years
+Primary Track: frontend
+Education: M.S. in Computer Science, University of Washington
+
+SUMMARY
+UI Engineer with 7.2 years of experience specializing in HTML, TypeScript, CSS, React. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, TypeScript, CSS, React, Vite, Node.js, Storybook, AWS, Jest, Accessibility, Webpack, Web Performance, Cypress
+
+EXPERIENCE
+- UI Engineer at Veridian Labs (2025 - Present)
+  * Architected and delivered production features using TypeScript, CSS, Webpack.
+  * Improved core workflow latency and reliability by 28% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- UI Engineer at Vanguard Digital (2024 - 2025)
+  * Architected and delivered production features using Storybook, Accessibility, AWS.
+  * Improved core workflow latency and reliability by 51% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- UI Engineer at Nimbus Cloud (2019 - 2024)
+  * Architected and delivered production features using Webpack, Web Performance, TypeScript.
+  * Improved core workflow latency and reliability by 52% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, TypeScript, CSS.
+- Automated monitoring and deployment workflows incorporating Web Performance, Cypress.

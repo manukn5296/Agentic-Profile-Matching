@@ -1,0 +1,32 @@
+Candidate ID: CAND-075
+Name: Henry Reed
+Email: henry.reed75@example.com
+Title: Web Application Engineer
+Location: San Francisco, CA
+Total Experience: 7.0 years
+Primary Track: fullstack
+Education: B.S. in Information Systems, University of Michigan
+
+SUMMARY
+Web Application Engineer with 7.0 years of experience specializing in React, SQL, Python, JavaScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+React, SQL, Python, JavaScript, REST APIs, Terraform, Kubernetes, TypeScript, Django, CI/CD
+
+EXPERIENCE
+- Web Application Engineer at PulsePay (2025 - Present)
+  * Architected and delivered production features using REST APIs, Django, React.
+  * Improved core workflow latency and reliability by 29% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Web Application Engineer at Solstice Commerce (2024 - 2025)
+  * Architected and delivered production features using CI/CD, Python, Kubernetes.
+  * Improved core workflow latency and reliability by 22% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Web Application Engineer at BrightPath Health (2019 - 2024)
+  * Architected and delivered production features using CI/CD, JavaScript, Kubernetes.
+  * Improved core workflow latency and reliability by 52% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable fullstack application using React, SQL, Python.
+- Automated monitoring and deployment workflows incorporating Django, CI/CD.

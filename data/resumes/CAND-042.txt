@@ -1,0 +1,32 @@
+Candidate ID: CAND-042
+Name: Audrey Brooks
+Email: audrey.brooks42@example.com
+Title: UI Engineer
+Location: Boston, MA
+Total Experience: 6.4 years
+Primary Track: frontend
+Education: M.S. in Computer Science, UIUC
+
+SUMMARY
+UI Engineer with 6.4 years of experience specializing in HTML, JavaScript, React, TypeScript. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+HTML, JavaScript, React, TypeScript, CSS, Web Performance, GraphQL, REST APIs, Accessibility, Vite, Cypress, Redux, Webpack, AWS
+
+EXPERIENCE
+- UI Engineer at Vanguard Digital (2025 - Present)
+  * Architected and delivered production features using AWS, CSS, Redux.
+  * Improved core workflow latency and reliability by 39% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- UI Engineer at BrightPath Health (2022 - 2025)
+  * Architected and delivered production features using JavaScript, Accessibility, Cypress.
+  * Improved core workflow latency and reliability by 25% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- UI Engineer at Solstice Commerce (2020 - 2022)
+  * Architected and delivered production features using Webpack, Web Performance, AWS.
+  * Improved core workflow latency and reliability by 27% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable frontend application using HTML, JavaScript, React.
+- Automated monitoring and deployment workflows incorporating Webpack, AWS.

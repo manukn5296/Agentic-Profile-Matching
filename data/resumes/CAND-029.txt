@@ -1,0 +1,28 @@
+Candidate ID: CAND-029
+Name: Leo Carter
+Email: leo.carter29@example.com
+Title: AI Engineer
+Location: Chicago, IL
+Total Experience: 7.7 years
+Primary Track: ml
+Education: B.S. in Electrical Engineering, UC Berkeley
+
+SUMMARY
+AI Engineer with 7.7 years of experience specializing in PyTorch, SQL, Python, Machine Learning. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+PyTorch, SQL, Python, Machine Learning, Docker, Kubernetes, LangGraph, Scikit-learn, MLOps, Spark, Evaluation
+
+EXPERIENCE
+- AI Engineer at CoreStack (2022 - Present)
+  * Architected and delivered production features using SQL, Scikit-learn, Docker.
+  * Improved core workflow latency and reliability by 39% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- AI Engineer at PulsePay (2018 - 2022)
+  * Architected and delivered production features using Kubernetes, MLOps, LangGraph.
+  * Improved core workflow latency and reliability by 38% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable ml application using PyTorch, SQL, Python.
+- Automated monitoring and deployment workflows incorporating Spark, Evaluation.

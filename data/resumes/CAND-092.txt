@@ -1,0 +1,27 @@
+Candidate ID: CAND-092
+Name: Noah Sharma
+Email: noah.sharma92@example.com
+Title: UI Engineer
+Location: Seattle, WA
+Total Experience: 1.4 years
+Primary Track: frontend
+Education: M.S. in Data Science, University of Michigan
+
+SUMMARY
+UI Engineer with 1.4 years of experience specializing in CSS, JavaScript, HTML, AWS. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, JavaScript, HTML, AWS, Webpack, Node.js, Docker, Redux, Web Performance, Storybook
+
+EXPERIENCE
+- UI Engineer at FinEdge (2025 - Present)
+  * Architected and delivered production features using JavaScript, Web Performance, AWS.
+  * Improved core workflow latency and reliability by 27% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, JavaScript, HTML.
+- Automated monitoring and deployment workflows incorporating Web Performance, Storybook.
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect

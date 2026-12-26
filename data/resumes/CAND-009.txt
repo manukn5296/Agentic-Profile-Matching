@@ -1,0 +1,24 @@
+Candidate ID: CAND-009
+Name: Leah Hayes
+Email: leah.hayes9@example.com
+Title: Frontend Engineer
+Location: Denver, CO
+Total Experience: 1.8 years
+Primary Track: frontend
+Education: M.S. in Computer Science, University of Michigan
+
+SUMMARY
+Frontend Engineer with 1.8 years of experience specializing in CSS, React, JavaScript, Vite. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+CSS, React, JavaScript, Vite, Webpack, Redux, Accessibility
+
+EXPERIENCE
+- Frontend Engineer at PulsePay (2024 - Present)
+  * Architected and delivered production features using Vite, Redux, Webpack.
+  * Improved core workflow latency and reliability by 51% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable frontend application using CSS, React, JavaScript.
+- Automated monitoring and deployment workflows incorporating Redux, Accessibility.

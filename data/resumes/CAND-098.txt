@@ -1,0 +1,31 @@
+Candidate ID: CAND-098
+Name: Ethan Hayes
+Email: ethan.hayes98@example.com
+Title: React Developer
+Location: Chicago, IL
+Total Experience: 4.0 years
+Primary Track: frontend
+Education: M.S. in Computer Science, Carnegie Mellon University
+
+SUMMARY
+React Developer with 4.0 years of experience specializing in JavaScript, TypeScript, HTML, Accessibility. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+JavaScript, TypeScript, HTML, Accessibility, Vite, Jest, Redux, REST APIs, GraphQL, AWS, Next.js
+
+EXPERIENCE
+- React Developer at Kinetic Studio (2024 - Present)
+  * Architected and delivered production features using Redux, GraphQL, JavaScript.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- React Developer at BrightPath Health (2022 - 2024)
+  * Architected and delivered production features using JavaScript, Redux, REST APIs.
+  * Improved core workflow latency and reliability by 33% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable frontend application using JavaScript, TypeScript, HTML.
+- Automated monitoring and deployment workflows incorporating AWS, Next.js.
+
+CERTIFICATIONS
+- DeepLearning.AI Generative AI Specialist

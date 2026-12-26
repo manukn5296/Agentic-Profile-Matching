@@ -1,0 +1,35 @@
+Candidate ID: CAND-081
+Name: Aarav Reddy
+Email: aarav.reddy81@example.com
+Title: Platform Engineer
+Location: Seattle, WA
+Total Experience: 5.9 years
+Primary Track: backend
+Education: B.S. in Electrical Engineering, Georgia Tech
+
+SUMMARY
+Platform Engineer with 5.9 years of experience specializing in Docker, SQL, REST APIs, PostgreSQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Docker, SQL, REST APIs, PostgreSQL, Python, Kubernetes, GraphQL, Terraform, GCP, AWS, FastAPI, Kafka, Go
+
+EXPERIENCE
+- Platform Engineer at CoreStack (2025 - Present)
+  * Architected and delivered production features using Kubernetes, Python, Go.
+  * Improved core workflow latency and reliability by 47% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Platform Engineer at Kinetic Studio (2021 - 2025)
+  * Architected and delivered production features using Terraform, SQL, Go.
+  * Improved core workflow latency and reliability by 46% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- Platform Engineer at PulsePay (2020 - 2021)
+  * Architected and delivered production features using Python, Docker, SQL.
+  * Improved core workflow latency and reliability by 19% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable backend application using Docker, SQL, REST APIs.
+- Automated monitoring and deployment workflows incorporating Kafka, Go.
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect

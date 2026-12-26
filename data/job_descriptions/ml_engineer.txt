@@ -1,0 +1,18 @@
+Title: Machine Learning Engineer (GenAI / RAG)
+Location: San Francisco, CA or Seattle, WA
+Experience: 3+ years
+
+About the Role:
+Build production LLM applications, hybrid retrieval pipelines, and evaluation harnesses for enterprise workflows.
+
+Must-Have Requirements:
+- 3+ years of experience in Machine Learning or AI engineering
+- Strong Python and PyTorch experience
+- Hands-on experience with RAG, LLMs, and NLP
+- SQL and data analysis skills
+
+Nice-to-Have:
+- LangGraph or LangChain agent orchestration
+- Vector Databases and Evaluation frameworks
+- MLOps, Docker, Kubernetes, and AWS
+- FastAPI service deployment

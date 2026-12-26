@@ -1,0 +1,31 @@
+Candidate ID: CAND-097
+Name: Daniel Bhat
+Email: daniel.bhat97@example.com
+Title: Applied Scientist
+Location: Remote (US)
+Total Experience: 5.4 years
+Primary Track: ml
+Education: B.S. in Electrical Engineering, University of Washington
+
+SUMMARY
+Applied Scientist with 5.4 years of experience specializing in Statistics, Python, Machine Learning, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Statistics, Python, Machine Learning, SQL, PyTorch, Scikit-learn, Kubernetes, FastAPI, TensorFlow
+
+EXPERIENCE
+- Applied Scientist at Vanguard Digital (2023 - Present)
+  * Architected and delivered production features using Scikit-learn, TensorFlow, SQL.
+  * Improved core workflow latency and reliability by 35% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Applied Scientist at PulsePay (2021 - 2023)
+  * Architected and delivered production features using SQL, Machine Learning, Kubernetes.
+  * Improved core workflow latency and reliability by 24% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable ml application using Statistics, Python, Machine Learning.
+- Automated monitoring and deployment workflows incorporating FastAPI, TensorFlow.
+
+CERTIFICATIONS
+- Google Cloud Professional Developer

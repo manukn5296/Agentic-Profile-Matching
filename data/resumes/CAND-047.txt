@@ -1,0 +1,32 @@
+Candidate ID: CAND-047
+Name: Owen Bennett
+Email: owen.bennett47@example.com
+Title: Platform Engineer
+Location: Chicago, IL
+Total Experience: 5.4 years
+Primary Track: backend
+Education: M.S. in Data Science, Georgia Tech
+
+SUMMARY
+Platform Engineer with 5.4 years of experience specializing in Docker, REST APIs, Python, PostgreSQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Docker, REST APIs, Python, PostgreSQL, GraphQL, GCP, FastAPI, Microservices, Go, Kubernetes, Kafka
+
+EXPERIENCE
+- Platform Engineer at FinEdge (2025 - Present)
+  * Architected and delivered production features using REST APIs, Python, GraphQL.
+  * Improved core workflow latency and reliability by 46% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 5 engineers.
+- Platform Engineer at Loomis Software (2023 - 2025)
+  * Architected and delivered production features using REST APIs, PostgreSQL, Microservices.
+  * Improved core workflow latency and reliability by 40% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Platform Engineer at Loomis Software (2021 - 2023)
+  * Architected and delivered production features using Docker, FastAPI, Go.
+  * Improved core workflow latency and reliability by 41% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+
+PROJECTS
+- Built a scalable backend application using Docker, REST APIs, Python.
+- Automated monitoring and deployment workflows incorporating Kubernetes, Kafka.

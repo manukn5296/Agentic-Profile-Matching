@@ -1,0 +1,35 @@
+Candidate ID: CAND-071
+Name: Audrey Nguyen
+Email: audrey.nguyen71@example.com
+Title: Staff Frontend Engineer
+Location: Boston, MA
+Total Experience: 10.2 years
+Primary Track: frontend
+Education: B.S. in Computer Science, IIT Bombay
+
+SUMMARY
+Staff Frontend Engineer with 10.2 years of experience specializing in TypeScript, HTML, React, CSS. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+TypeScript, HTML, React, CSS, JavaScript, Web Performance, CI/CD, Redux, Vite, Cypress, AWS, Storybook, Tailwind CSS
+
+EXPERIENCE
+- Staff Frontend Engineer at PulsePay (2025 - Present)
+  * Architected and delivered production features using CSS, Cypress, AWS.
+  * Improved core workflow latency and reliability by 31% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Frontend Engineer at Harbor Logistics (2023 - 2025)
+  * Architected and delivered production features using JavaScript, TypeScript, CSS.
+  * Improved core workflow latency and reliability by 30% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Frontend Engineer at Crestline Tech (2016 - 2023)
+  * Architected and delivered production features using CSS, Storybook, Cypress.
+  * Improved core workflow latency and reliability by 31% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable frontend application using TypeScript, HTML, React.
+- Automated monitoring and deployment workflows incorporating Storybook, Tailwind CSS.
+
+CERTIFICATIONS
+- Certified Kubernetes Application Developer

@@ -1,0 +1,28 @@
+Candidate ID: CAND-051
+Name: Noah Desai
+Email: noah.desai51@example.com
+Title: Machine Learning Engineer
+Location: Bengaluru, India
+Total Experience: 2.9 years
+Primary Track: ml
+Education: B.Tech in Software Engineering, UC Berkeley
+
+SUMMARY
+Machine Learning Engineer with 2.9 years of experience specializing in Machine Learning, Statistics, SQL, NLP. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+Machine Learning, Statistics, SQL, NLP, FastAPI, Docker, MLOps
+
+EXPERIENCE
+- Machine Learning Engineer at FinEdge (2025 - Present)
+  * Architected and delivered production features using SQL, Machine Learning, MLOps.
+  * Improved core workflow latency and reliability by 35% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+- Machine Learning Engineer at Kinetic Studio (2023 - 2025)
+  * Architected and delivered production features using NLP, MLOps, Docker.
+  * Improved core workflow latency and reliability by 42% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable ml application using Machine Learning, Statistics, SQL.
+- Automated monitoring and deployment workflows incorporating Docker, MLOps.

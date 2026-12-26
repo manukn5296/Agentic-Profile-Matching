@@ -1,0 +1,32 @@
+Candidate ID: CAND-064
+Name: Daniel Perry
+Email: daniel.perry64@example.com
+Title: Backend Engineer
+Location: Austin, TX
+Total Experience: 5.0 years
+Primary Track: backend
+Education: B.S. in Computer Science, IIT Bombay
+
+SUMMARY
+Backend Engineer with 5.0 years of experience specializing in REST APIs, Docker, Python, System Design. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+REST APIs, Docker, Python, System Design, CI/CD, Microservices, Go
+
+EXPERIENCE
+- Backend Engineer at Harbor Logistics (2025 - Present)
+  * Architected and delivered production features using Python, System Design, CI/CD.
+  * Improved core workflow latency and reliability by 51% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Backend Engineer at Clearview Data (2023 - 2025)
+  * Architected and delivered production features using Python, Docker, REST APIs.
+  * Improved core workflow latency and reliability by 39% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- Backend Engineer at Clearview Data (2021 - 2023)
+  * Architected and delivered production features using Microservices, Python, Docker.
+  * Improved core workflow latency and reliability by 18% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+
+PROJECTS
+- Built a scalable backend application using REST APIs, Docker, Python.
+- Automated monitoring and deployment workflows incorporating Microservices, Go.

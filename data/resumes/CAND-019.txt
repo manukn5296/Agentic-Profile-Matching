@@ -1,0 +1,32 @@
+Candidate ID: CAND-019
+Name: Arjun Mehta
+Email: arjun.mehta19@example.com
+Title: API Engineer
+Location: Remote (US)
+Total Experience: 4.2 years
+Primary Track: backend
+Education: B.S. in Information Systems, Georgia Tech
+
+SUMMARY
+API Engineer with 4.2 years of experience specializing in REST APIs, PostgreSQL, Python, SQL. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+REST APIs, PostgreSQL, Python, SQL, Go, CI/CD, AWS, System Design, Kafka, Django
+
+EXPERIENCE
+- API Engineer at Nimbus Cloud (2025 - Present)
+  * Architected and delivered production features using SQL, Django, REST APIs.
+  * Improved core workflow latency and reliability by 27% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 2 engineers.
+- API Engineer at Crestline Tech (2024 - 2025)
+  * Architected and delivered production features using PostgreSQL, SQL, System Design.
+  * Improved core workflow latency and reliability by 34% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 3 engineers.
+- API Engineer at BrightPath Health (2022 - 2024)
+  * Architected and delivered production features using Django, PostgreSQL, Python.
+  * Improved core workflow latency and reliability by 37% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 1 engineers.
+
+PROJECTS
+- Built a scalable backend application using REST APIs, PostgreSQL, Python.
+- Automated monitoring and deployment workflows incorporating Kafka, Django.

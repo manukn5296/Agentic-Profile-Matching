@@ -1,0 +1,28 @@
+Candidate ID: CAND-027
+Name: Meera Ward
+Email: meera.ward27@example.com
+Title: Machine Learning Engineer
+Location: Seattle, WA
+Total Experience: 3.5 years
+Primary Track: ml
+Education: M.S. in Data Science, UC Berkeley
+
+SUMMARY
+Machine Learning Engineer with 3.5 years of experience specializing in SQL, Statistics, Python, TensorFlow. Track record of delivering reliable production software in agile teams.
+
+SKILLS
+SQL, Statistics, Python, TensorFlow, AWS, Kubernetes, RAG, LLMs, LangChain
+
+EXPERIENCE
+- Machine Learning Engineer at Northstar Systems (2025 - Present)
+  * Architected and delivered production features using Statistics, LLMs, SQL.
+  * Improved core workflow latency and reliability by 27% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+- Machine Learning Engineer at FinEdge (2022 - 2025)
+  * Architected and delivered production features using LangChain, AWS, TensorFlow.
+  * Improved core workflow latency and reliability by 48% across high-traffic services.
+  * Collaborated with product, design, and QA peers in agile sprints and mentored 4 engineers.
+
+PROJECTS
+- Built a scalable ml application using SQL, Statistics, Python.
+- Automated monitoring and deployment workflows incorporating LLMs, LangChain.
