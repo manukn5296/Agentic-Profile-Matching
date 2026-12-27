@@ -2,10 +2,11 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from services.scoring import score_candidate
-from tools.matching_tools import call_llm
+from tools.matching_tools import call_llm, has_llm_key
 from tools.rag_tool import ResumeRAGIndex
 
 
@@ -119,22 +120,7 @@ def answer_candidate_question(
 ) -> str:
     """Answer natural-language questions about a specific candidate (e.g. 'what is Caleb Diaz role')."""
     low = question.lower()
-    # Try matching CAND-XXX first, then full name, then unique first/last name
-    target = None
-    import re
-    if m := re.search(r"cand-\d{3}", low, re.I):
-        target = index.get_candidate(m.group(0))
-    if not target:
-        for cand in index.candidates.values():
-            if cand["name"].lower() in low:
-                target = cand
-                break
-    if not target:
-        for cand in shortlist:
-            first = cand["name"].split()[0].lower()
-            if re.search(r"\b" + re.escape(first) + r"\b", low):
-                target = index.get_candidate(cand["candidate_id"])
-                break
+    target = _find_mentioned_candidate(question, index, shortlist)
 
     if not target:
         # Handle shortlist / pool superlative queries deterministically (e.g. "most experienced candidate")
@@ -216,7 +202,6 @@ def answer_candidate_question(
 
 
 def _find_mentioned_candidate(question: str, index: ResumeRAGIndex, shortlist: list[dict[str, Any]]) -> dict[str, Any] | None:
-    import re
     low = question.lower()
     if m := re.search(r"cand-\d{3}", low, re.I):
         if cand := index.get_candidate(m.group(0)):
@@ -241,7 +226,7 @@ def llm_answer_question(
     model: str = "",
 ) -> str:
     """Answer free-form Q&A grounded in candidate resume(s) using the configured LLM, with offline fallback."""
-    if provider and provider.lower() != "offline" and api_key.strip():
+    if has_llm_key(provider, api_key):
         target = _find_mentioned_candidate(question, index, shortlist)
         reqs = requirements or {}
         if target:
@@ -290,7 +275,7 @@ def llm_executive_summary(
     model: str = "",
 ) -> str:
     """Generate a concise executive narrative summary for Round 2 or Round 3 when an LLM is configured."""
-    if not (provider and provider.lower() != "offline" and api_key.strip()) or not items:
+    if not has_llm_key(provider, api_key) or not items:
         return ""
 
     reqs = requirements or {}

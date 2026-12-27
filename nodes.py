@@ -9,7 +9,6 @@ from typing import Any
 from langgraph.graph import END
 
 from services.formatting import (
-    answer_candidate_question,
     explain_pair,
     format_comparison_markdown,
     format_interview_markdown,

@@ -22,7 +22,6 @@ from nodes import (
 )
 from services.refinement import detect_intent
 from state import MatchingState, append_message
-from tools import AVAILABLE_TOOLS
 from tools.fs_tools import write_report
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent

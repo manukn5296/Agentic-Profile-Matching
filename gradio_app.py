@@ -15,7 +15,6 @@ Run with a live public share link:
 
 from __future__ import annotations
 
-import json
 import sys
 import tempfile
 from pathlib import Path
@@ -104,28 +103,25 @@ def _screen_candidates(
     prov_code, default_model = PROVIDER_DEFAULTS.get(provider_label, ("offline", ""))
     final_model = (model_name or "").strip() or default_model
 
-    # Build index from uploaded files or built-in 100 resumes
-    source_note = ""
-    if uploaded_files and not use_builtin_dataset:
-        items: list[dict[str, str]] = []
+    # Build index from uploaded files and/or built-in 100 resumes
+    if uploaded_files:
+        items: list[dict[str, str]] = (
+            [
+                {"source_path": m["path"], "text": read_file(m["path"]), "fallback_id": Path(m["path"]).stem}
+                for m in list_files("data/resumes", extension=".txt")
+            ]
+            if use_builtin_dataset
+            else []
+        )
         for idx, fobj in enumerate(uploaded_files, start=1):
             fpath = fobj if isinstance(fobj, str) else getattr(fobj, "name", str(fobj))
-            text = extract_text_from_file(fpath)
-            items.append({"source_path": fpath, "text": text, "fallback_id": f"UPL-{idx:03d}"})
+            items.append({"source_path": fpath, "text": extract_text_from_file(fpath), "fallback_id": f"UPL-{idx:03d}"})
         set_custom_index(items)
-        source_note = f"Indexed **{len(items)} uploaded resume(s)**."
-    elif uploaded_files and use_builtin_dataset:
-        # Combine built-in 100 resumes with uploaded files
-        items = [
-            {"source_path": m["path"], "text": read_file(m["path"]), "fallback_id": Path(m["path"]).stem}
-            for m in list_files("data/resumes", extension=".txt")
-        ]
-        for idx, fobj in enumerate(uploaded_files, start=1):
-            fpath = fobj if isinstance(fobj, str) else getattr(fobj, "name", str(fobj))
-            text = extract_text_from_file(fpath)
-            items.append({"source_path": fpath, "text": text, "fallback_id": f"UPL-{idx:03d}"})
-        set_custom_index(items)
-        source_note = f"Indexed **100 built-in + {len(uploaded_files)} uploaded resume(s)**."
+        source_note = (
+            f"Indexed **100 built-in + {len(uploaded_files)} uploaded resume(s)**."
+            if use_builtin_dataset
+            else f"Indexed **{len(items)} uploaded resume(s)**."
+        )
     else:
         reset_default_index()
         source_note = "Indexed **100 built-in sample resumes**."

@@ -21,6 +21,17 @@ from tools.rag_tool import ResumeRAGIndex, get_default_index
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 
+def has_llm_key(provider: str, api_key: str) -> bool:
+    """Return True when a non-offline LLM provider and API key are supplied."""
+    return bool(provider and provider.lower().strip() != "offline" and (api_key or "").strip())
+
+
+def _parse_llm_json(raw_text: str) -> Any:
+    """Strip optional Markdown code fences and parse JSON."""
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text.strip(), flags=re.I)
+    return json.loads(cleaned)
+
+
 def call_llm(prompt: str, provider: str = "gemini", api_key: str = "", model: str = "") -> str | None:
     """Call Gemini, OpenAI, OpenRouter, or Anthropic with a user-supplied API key."""
     key = (api_key or "").strip()
@@ -38,27 +49,18 @@ def call_llm(prompt: str, provider: str = "gemini", api_key: str = "", model: st
         except Exception:
             return None
 
-    if prov == "openai" and key:
+    openai_compat = {
+        "openai": ("https://api.openai.com/v1/chat/completions", "gpt-4o-mini"),
+        "openrouter": ("https://openrouter.ai/api/v1/chat/completions", "openai/gpt-4o-mini"),
+    }
+    if prov in openai_compat and key:
+        url, default_model = openai_compat[prov]
         try:
             import requests
             r = requests.post(
-                "https://api.openai.com/v1/chat/completions",
+                url,
                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                json={"model": model or "gpt-4o-mini", "messages": [{"role": "user", "content": prompt}], "temperature": 0.2},
-                timeout=30,
-            )
-            if r.ok:
-                return (r.json()["choices"][0]["message"]["content"] or "").strip()
-        except Exception:
-            return None
-
-    if prov == "openrouter" and key:
-        try:
-            import requests
-            r = requests.post(
-                "https://openrouter.ai/api/v1/chat/completions",
-                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                json={"model": model or "openai/gpt-4o-mini", "messages": [{"role": "user", "content": prompt}], "temperature": 0.2},
+                json={"model": model or default_model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.2},
                 timeout=30,
             )
             if r.ok:
@@ -112,7 +114,7 @@ def extract_requirements(
     model: str = "",
 ) -> dict[str, Any]:
     """Parse a job description into must-have vs nice-to-have requirements."""
-    if use_llm or (provider and provider.lower() != "offline" and api_key.strip()):
+    if use_llm or has_llm_key(provider, api_key):
         prompt = (
             "Extract structured requirements from this job description as JSON with keys: "
             "role_title (str), location (str), min_years (float), "
@@ -124,8 +126,7 @@ def extract_requirements(
         raw_text = call_llm(prompt, provider=provider, api_key=api_key, model=model)
         if raw_text:
             try:
-                raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.I)
-                parsed = json.loads(raw)
+                parsed = _parse_llm_json(raw_text)
                 if isinstance(parsed, dict) and parsed.get("must_have") is not None:
                     must_norm = _normalize_skill_list(parsed.get("must_have", []))
                     nice_norm = [s for s in _normalize_skill_list(parsed.get("nice_to_have", [])) if s not in must_norm]
@@ -236,7 +237,7 @@ def generate_interview_questions(
     scored = score_candidate(profile, reqs, rag_similarity=0.5)
 
     # Try LLM-tailored project-specific questions when a provider + API key are set
-    if provider and provider.lower() != "offline" and api_key.strip():
+    if has_llm_key(provider, api_key):
         prompt = (
             "You are a senior technical interviewer. Generate 6 tailored screening interview questions "
             "grounded in this candidate's ACTUAL experience, projects, strengths, and skill gaps for the role below.\n"
@@ -254,8 +255,7 @@ def generate_interview_questions(
         raw_text = call_llm(prompt, provider=provider, api_key=api_key, model=model)
         if raw_text:
             try:
-                raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.I)
-                parsed = json.loads(raw)
+                parsed = _parse_llm_json(raw_text)
                 if isinstance(parsed, list) and parsed and all(isinstance(q, dict) and q.get("question") for q in parsed):
                     return {
                         "candidate_id": profile["candidate_id"],
